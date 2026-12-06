@@ -10,6 +10,7 @@ from scripts.factory_led_lcm import interactive_factory_test
 from scripts.keypad_listener import listen_keypad
 from scripts.keypad_remote import interactive_remote
 from scripts.lava_serial import BAUD, KEYPAD_LAYOUT, PORT
+from scripts.make_call import make_call
 from scripts.modem_control import interactive_modem
 from scripts.open_menu import open_menu
 from scripts.type_number import DEFAULT_NUMBER, type_number
@@ -19,6 +20,12 @@ def run_type_number() -> None:
     """Prompt for an optional number (default 987654321) and type it on the phone."""
     raw = input(f"Enter number [{DEFAULT_NUMBER}]: ").strip()
     type_number(raw or DEFAULT_NUMBER)
+
+
+def run_make_call() -> None:
+    """Prompt for an optional number (default 987654321), enter it, and press Call ('S')."""
+    raw = input(f"Enter number to call [{DEFAULT_NUMBER}]: ").strip()
+    make_call(raw or DEFAULT_NUMBER)
 
 
 def run_adc_monitor() -> None:
@@ -51,6 +58,7 @@ SERVICES = [
     ("7", "Modem / RF / Sleep Control", "Inspect status and toggle AT+CFUN, AT+ESLP, or AT+CHUP", interactive_modem),
     ("8", "Factory LED / LCD Hooks", "Trigger AT+ELED (0/1/2) and AT+ELCM factory handlers", interactive_factory_test),
     ("9", "Show Keypad Layout Map", "Print verified Lava A1 to AT+CKPD key codes", show_keypad_map),
+    ("10", "Make a Call", "Wake phone, enter number, and press Call key 'S'", run_make_call),
 ]
 
 
