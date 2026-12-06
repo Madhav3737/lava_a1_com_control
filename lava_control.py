@@ -4,15 +4,15 @@
 import sys
 import serial
 
-from adc_monitor import monitor_adc
-from device_info import read_device_info
-from factory_led_lcm import interactive_factory_test
-from keypad_listener import listen_keypad
-from keypad_remote import interactive_remote
-from lava_serial import BAUD, KEYPAD_LAYOUT, PORT
-from modem_control import interactive_modem
-from open_menu import open_menu
-from type_number import DEFAULT_NUMBER, type_number
+from scripts.adc_monitor import monitor_adc
+from scripts.device_info import read_device_info
+from scripts.factory_led_lcm import interactive_factory_test
+from scripts.keypad_listener import listen_keypad
+from scripts.keypad_remote import interactive_remote
+from scripts.lava_serial import BAUD, KEYPAD_LAYOUT, PORT
+from scripts.modem_control import interactive_modem
+from scripts.open_menu import open_menu
+from scripts.type_number import DEFAULT_NUMBER, type_number
 
 
 def run_type_number() -> None:

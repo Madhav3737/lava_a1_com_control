@@ -4,7 +4,7 @@
 import sys
 import serial
 
-from lava_serial import BAUD, PORT, press_key, wake_phone
+from scripts.lava_serial import BAUD, PORT, press_key, wake_phone
 
 DEFAULT_NUMBER = "987654321"
 

@@ -4,7 +4,7 @@
 import sys
 import serial
 
-from lava_serial import BAUD, PORT, send_at
+from scripts.lava_serial import BAUD, PORT, send_at
 
 
 def show_status(ser: serial.Serial) -> None:

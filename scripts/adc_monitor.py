@@ -3,7 +3,7 @@
 
 import sys
 
-from lava_serial import BAUD, PORT, stream_events
+from scripts.lava_serial import BAUD, PORT, stream_events
 
 
 def monitor_adc(duration: float | None = None, port: str = PORT, baud: int = BAUD) -> None:

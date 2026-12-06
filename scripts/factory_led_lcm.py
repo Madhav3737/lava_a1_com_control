@@ -4,7 +4,7 @@
 import sys
 import serial
 
-from lava_serial import BAUD, PORT, send_at
+from scripts.lava_serial import BAUD, PORT, send_at
 
 
 def run_led_hook(value: str | None = None, port: str = PORT, baud: int = BAUD) -> None:

@@ -4,7 +4,7 @@
 import sys
 import serial
 
-from lava_serial import BAUD, KEYPAD_LAYOUT, PORT, press_key, wake_phone
+from scripts.lava_serial import BAUD, KEYPAD_LAYOUT, PORT, press_key, wake_phone
 
 
 def open_menu(key: str = KEYPAD_LAYOUT["left_softkey"], port: str = PORT, baud: int = BAUD) -> None:

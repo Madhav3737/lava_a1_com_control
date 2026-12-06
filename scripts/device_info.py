@@ -3,7 +3,7 @@
 
 import serial
 
-from lava_serial import BAUD, PORT, send_at
+from scripts.lava_serial import BAUD, PORT, send_at
 
 INFO_QUERIES = [
     ("Chipset", "AT+ECHIP?"),
